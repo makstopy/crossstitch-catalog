@@ -1,8 +1,8 @@
 {
   "min_version_code": 49,
   "min_version_name": "3.5.10",
-  "latest_version_code": 61,
-  "latest_version_name": "3.5.22",
+  "latest_version_code": 62,
+  "latest_version_name": "3.5.23",
   "force_update": false,
   "store_url": "https://play.google.com/store/apps/details?id=com.crossstitch.companion",
   "market_url": "market://details?id=com.crossstitch.companion",
@@ -31,11 +31,10 @@
     "fr": "Mettre à jour sur Google Play"
   },
   "whats_new": {
-    "ru": "• Облачная синхронизация SUPER: вход через Google или Email для сохранения всех схем, прогресса, запасов ниток и настроек между устройствами\n• Ускорен запуск приложения, мгновенная загрузка каталога и более плавная конвертация фото\n• Исправлены ошибки, улучшено использование памяти при экспорте PDF и общая стабильность",
-    "en": "• SUPER Cloud Sync: sign in with Google or Email to sync all your patterns, stitch progress, thread stash, and settings across devices\n• Faster app startup, instant Shop catalog loading, and smoother photo-to-pattern conversion\n• Fixed bugs, improved PDF export memory usage and overall stability",
-    "es": "• Sincronización en la nube SUPER: inicia sesión con Google o correo electrónico para sincronizar patrones, progreso, hilos y ajustes entre dispositivos\n• Inicio más rápido, carga instantánea del catálogo y conversión de fotos más fluida\n• Corrección de errores, mejor uso de memoria al exportar PDF y mayor estabilidad",
-    "pt": "• Sincronização na nuvem SUPER: entre com o Google ou e-mail para sincronizar gráficos, progresso, estoque de linhas e configurações entre dispositivos\n• Abertura mais rápida, carregamento instantâneo do catálogo e conversão de fotos mais fluida\n• Correção de bugs, melhor uso de memória ao exportar PDF e estabilidade geral",
-    "de": "• SUPER Cloud-Synchronisierung: Mit Google oder E-Mail anmelden, um Vorlagen, Fortschritt, Garnbestand und Einstellungen geräteübergreifend zu synchronisieren\n• Schnellerer App-Start, sofortiges Laden des Katalogs und flüssigere Fotokonvertierung\n• Fehlerbehebungen, optimierter Speicherverbrauch beim PDF-Export und höhere Stabilität",
-    "fr": "• Synchronisation Cloud SUPER : connectez-vous avec Google ou par e-mail pour synchroniser modèles, progrès, stock de fils et paramètres entre vos appareils\n• Démarrage plus rapide, chargement instantané du catalogue et conversion photo plus fluide\n• Correction de bugs, meilleure gestion mémoire lors de l'export PDF et stabilité générale"
+    "en": "• SUPER account cloud sync: keep all your patterns, stitch progress, thread stash, and settings synced across devices\n• Improved image-to-pattern converter: sharper grid and contour recognition, cleaner colors, and the new Beauty Mode",
+    "es": "• Sincronización en la nube de la cuenta SUPER: mantén tus patrones, progreso, hilos y ajustes sincronizados entre dispositivos\n• Conversor de imágenes a patrones mejorado: reconocimiento más preciso de cuadrículas y contornos, colores más limpios y nuevo Beauty Mode",
+    "pt": "• Sincronização na nuvem da conta SUPER: mantenha seus gráficos, progresso, estoque de linhas e configurações sincronizados entre dispositivos\n• Conversor de imagens em gráficos aprimorado: reconhecimento mais preciso de grades e contornos, cores mais limpas e o novo Beauty Mode",
+    "de": "• Cloud-Synchronisierung für SUPER-Konten: Halte Vorlagen, Fortschritt, Garnbestand und Einstellungen geräteübergreifend synchron\n• Verbesserter Bild-zu-Vorlage-Konverter: Präzisere Raster- und Konturerkennung, klarere Farben und der neue Beauty-Modus",
+    "fr": "• Synchronisation Cloud du compte SUPER : gardez vos modèles, progrès, stock de fils et paramètres synchronisés entre vos appareils\n• Convertisseur d'images en modèles amélioré : reconnaissance plus précise des grilles et contours, couleurs plus nettes et nouveau mode Beauty"
   }
 }
