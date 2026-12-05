@@ -1,8 +1,8 @@
 {
   "min_version_code": 49,
   "min_version_name": "3.5.10",
-  "latest_version_code": 62,
-  "latest_version_name": "3.5.23",
+  "latest_version_code": 63,
+  "latest_version_name": "3.5.24",
   "force_update": false,
   "store_url": "https://play.google.com/store/apps/details?id=com.crossstitch.companion",
   "market_url": "market://details?id=com.crossstitch.companion",
@@ -31,10 +31,11 @@
     "fr": "Mettre à jour sur Google Play"
   },
   "whats_new": {
-    "en": "• SUPER account cloud sync: keep all your patterns, stitch progress, thread stash, and settings synced across devices\n• Improved image-to-pattern converter: sharper grid and contour recognition, cleaner colors, and the new Beauty Mode",
-    "es": "• Sincronización en la nube de la cuenta SUPER: mantén tus patrones, progreso, hilos y ajustes sincronizados entre dispositivos\n• Conversor de imágenes a patrones mejorado: reconocimiento más preciso de cuadrículas y contornos, colores más limpios y nuevo Beauty Mode",
-    "pt": "• Sincronização na nuvem da conta SUPER: mantenha seus gráficos, progresso, estoque de linhas e configurações sincronizados entre dispositivos\n• Conversor de imagens em gráficos aprimorado: reconhecimento mais preciso de grades e contornos, cores mais limpas e o novo Beauty Mode",
-    "de": "• Cloud-Synchronisierung für SUPER-Konten: Halte Vorlagen, Fortschritt, Garnbestand und Einstellungen geräteübergreifend synchron\n• Verbesserter Bild-zu-Vorlage-Konverter: Präzisere Raster- und Konturerkennung, klarere Farben und der neue Beauty-Modus",
-    "fr": "• Synchronisation Cloud du compte SUPER : gardez vos modèles, progrès, stock de fils et paramètres synchronisés entre vos appareils\n• Convertisseur d'images en modèles amélioré : reconnaissance plus précise des grilles et contours, couleurs plus nettes et nouveau mode Beauty"
+    "ru": "• Встроенный редактор схем доступен всем\n• Умные напоминания о вышивке и обновлённые итоги сессии",
+    "en": "• Built-in Pattern Editor is now available for everyone\n• Smart stitching reminders and refreshed Session Summary",
+    "es": "• Editor de patrones disponible para todos\n• Recordatorios inteligentes de bordado y nuevo resumen de sesión",
+    "pt": "• Editor de gráficos disponível para todos\n• Lembretes inteligentes de bordado e novo resumo da sessão",
+    "de": "• Integrierter Vorlagen-Editor für alle verfügbar\n• Smarte Stickerinnerungen und überarbeitete Sitzungsübersicht",
+    "fr": "• Éditeur de grilles intégré disponible pour tous\n• Rappels de broderie intelligents et nouveau résumé de session"
   }
 }
