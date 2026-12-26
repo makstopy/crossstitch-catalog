@@ -1,8 +1,8 @@
 {
   "min_version_code": 49,
   "min_version_name": "3.5.10",
-  "latest_version_code": 66,
-  "latest_version_name": "3.5.27",
+  "latest_version_code": 68,
+  "latest_version_name": "3.5.29",
   "force_update": false,
   "store_url": "https://play.google.com/store/apps/details?id=com.crossstitch.companion",
   "market_url": "market://details?id=com.crossstitch.companion",
@@ -12,7 +12,8 @@
     "es": "Actualización disponible",
     "pt": "Atualização disponível",
     "de": "Aktualisierung verfügbar",
-    "fr": "Mise à jour disponible"
+    "fr": "Mise à jour disponible",
+    "it": "Aggiornamento disponibile"
   },
   "message": {
     "ru": "Вышла новая версия приложения с новыми возможностями и улучшениями. Рекомендуем обновиться в Google Play.",
@@ -20,7 +21,8 @@
     "es": "Una nueva versión de la aplicación está disponible con mejoras y correcciones. Te recomendamos actualizar en Google Play.",
     "pt": "Uma nova versão do aplicativo está disponível com novos recursos e melhorias. Recomendamos atualizar no Google Play.",
     "de": "Eine neue Version der App ist verfügbar mit Verbesserungen und Fehlerbehebungen. Wir empfehlen ein Update im Google Play.",
-    "fr": "Une nouvelle version de l'application est disponible avec de nouvelles fonctionnalités et améliorations. Nous vous recommandons de mettre à jour sur Google Play."
+    "fr": "Une nouvelle version de l'application est disponible avec de nouvelles fonctionnalités et améliorations. Nous vous recommandons de mettre à jour sur Google Play.",
+    "it": "È disponibile una nuova versione dell'app con nuove funzionalità e miglioramenti. Ti consigliamo di aggiornare su Google Play."
   },
   "button_text": {
     "ru": "Обновить в Google Play",
@@ -28,14 +30,16 @@
     "es": "Actualizar en Google Play",
     "pt": "Atualizar no Google Play",
     "de": "In Google Play aktualisieren",
-    "fr": "Mettre à jour sur Google Play"
+    "fr": "Mettre à jour sur Google Play",
+    "it": "Aggiorna su Google Play"
   },
   "whats_new": {
-    "ru": "• Обновлённый набор стартовых схем с новогодними украшениями\n• Более стабильная работа подписок, напоминаний и улучшенная обратная связь",
-    "en": "• Refreshed starter patterns including festive Christmas decorations\n• More reliable subscriptions, smarter reminders, and improved feedback",
-    "es": "• Patrones iniciales renovados con adornos navideños\n• Suscripciones más estables, recordatorios mejorados y envío directo de comentarios",
-    "pt": "• Gráficos iniciais renovados com enfeites de Natal\n• Assinaturas mais estáveis, lembretes aprimorados e feedback direto no app",
-    "de": "• Neue Start-Vorlagen inklusive weihnachtlicher Dekoration\n• Stabilere Abos, bessere Stickerinnerungen und verbessertes Feedback",
-    "fr": "• Grilles de démarrage renouvelées avec des décorations de Noël\n• Abonnements plus fiables, rappels améliorés et envoi d'avis simplifié"
+    "ru": "• Умный импорт ZIP-архивов, файлов .PAT и улучшенное чтение PDF\n• Обновлённый векторный экспорт PDF с обложкой, обрезкой пустых полей и точным расчётом мотков\n• Быстрые пресеты фото-конвертера, автосохранение в редакторе и поддержка итальянского языка",
+    "en": "• Smarter import for ZIP bundles, .PAT files, and improved PDF recognition\n• Upgraded vector PDF export with preview cover page, cropped margins, and accurate skein counts\n• 1-tap Photo Converter presets, Editor autosave & DMC color swap, plus Italian language",
+    "es": "• Importación inteligente de archivos ZIP, .PAT y mejor lectura de PDF\n• Exportación PDF vectorial mejorada con portada, márgenes recortados y cálculo exacto de madejas\n• Ajustes rápidos en el conversor de fotos, autoguardado en el editor e idioma italiano",
+    "pt": "• Importação inteligente de arquivos ZIP, .PAT e leitura de PDF aprimorada\n• Exportação PDF vetorial com capa de prévia, margens recortadas e cálculo exato de meadas\n• Predefinições rápidas no conversor de fotos, salvamento automático no editor e idioma italiano",
+    "de": "• Smarter Import für ZIP-Archive, .PAT-Dateien und verbesserte PDF-Erkennung\n• Vektor-PDF-Export mit Vorschau-Deckblatt, zugeschnittenen Rändern und genauer Strang-Berechnung\n• 1-Tap-Stufen im Foto-Konverter, automatisches Speichern im Editor und Italienisch",
+    "fr": "• Import intelligent des archives ZIP, fichiers .PAT et meilleure lecture des PDF\n• Export PDF vectoriel avec couverture, marges recadrées et calcul exact des échevettes\n• Préréglages rapides dans le convertisseur photo, sauvegarde auto dans l'éditeur et italien",
+    "it": "• Importazione intelligente di archivi ZIP, file .PAT e migliore lettura PDF\n• Esportazione PDF vettoriale con copertina, margini ritagliati e calcolo esatto delle matassine\n• Preset rapidi nel convertitore foto, salvataggio automatico nell'editor e lingua italiana"
   }
 }
