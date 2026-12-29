@@ -1,8 +1,8 @@
 {
   "min_version_code": 49,
   "min_version_name": "3.5.10",
-  "latest_version_code": 68,
-  "latest_version_name": "3.5.29",
+  "latest_version_code": 71,
+  "latest_version_name": "3.5.32",
   "force_update": false,
   "store_url": "https://play.google.com/store/apps/details?id=com.crossstitch.companion",
   "market_url": "market://details?id=com.crossstitch.companion",
@@ -34,12 +34,12 @@
     "it": "Aggiorna su Google Play"
   },
   "whats_new": {
-    "ru": "• Умный импорт ZIP-архивов, файлов .PAT и улучшенное чтение PDF\n• Обновлённый векторный экспорт PDF с обложкой, обрезкой пустых полей и точным расчётом мотков\n• Быстрые пресеты фото-конвертера, автосохранение в редакторе и поддержка итальянского языка",
-    "en": "• Smarter import for ZIP bundles, .PAT files, and improved PDF recognition\n• Upgraded vector PDF export with preview cover page, cropped margins, and accurate skein counts\n• 1-tap Photo Converter presets, Editor autosave & DMC color swap, plus Italian language",
-    "es": "• Importación inteligente de archivos ZIP, .PAT y mejor lectura de PDF\n• Exportación PDF vectorial mejorada con portada, márgenes recortados y cálculo exacto de madejas\n• Ajustes rápidos en el conversor de fotos, autoguardado en el editor e idioma italiano",
-    "pt": "• Importação inteligente de arquivos ZIP, .PAT e leitura de PDF aprimorada\n• Exportação PDF vetorial com capa de prévia, margens recortadas e cálculo exato de meadas\n• Predefinições rápidas no conversor de fotos, salvamento automático no editor e idioma italiano",
-    "de": "• Smarter Import für ZIP-Archive, .PAT-Dateien und verbesserte PDF-Erkennung\n• Vektor-PDF-Export mit Vorschau-Deckblatt, zugeschnittenen Rändern und genauer Strang-Berechnung\n• 1-Tap-Stufen im Foto-Konverter, automatisches Speichern im Editor und Italienisch",
-    "fr": "• Import intelligent des archives ZIP, fichiers .PAT et meilleure lecture des PDF\n• Export PDF vectoriel avec couverture, marges recadrées et calcul exact des échevettes\n• Préréglages rapides dans le convertisseur photo, sauvegarde auto dans l'éditeur et italien",
-    "it": "• Importazione intelligente di archivi ZIP, file .PAT e migliore lettura PDF\n• Esportazione PDF vettoriale con copertina, margini ritagliati e calcolo esatto delle matassine\n• Preset rapidi nel convertitore foto, salvataggio automatico nell'editor e lingua italiana"
+    "ru": "• Точные таблицы перевода ниток Гамма, ПНК им. Кирова, Anchor и Madeira в конвертере\n• Обновлённая палитра DMC и автоматический пересчёт номеров для неначатых схем\n• Управление конфиденциальностью, удаление аккаунта в настройках и исправления стабильности",
+    "en": "• Accurate published conversion tables for Gamma, PNK, Anchor, and Madeira threads\n• Updated DMC color palette and automatic thread number refresh for unstarted patterns\n• Privacy choices, in-app account deletion in Settings, and stability improvements",
+    "es": "• Tablas oficiales de conversión de hilos Gamma, PNK, Anchor y Madeira en el conversor\n• Paleta DMC actualizada y actualización automática de códigos en esquemas no iniciados\n• Opciones de privacidad, eliminación de cuenta en Ajustes y mejoras de estabilidad",
+    "pt": "• Tabelas oficiais de conversão de linhas Gamma, PNK, Anchor e Madeira no conversor\n• Paleta DMC atualizada e recálculo automático de códigos em projetos não iniciados\n• Opções de privacidade, exclusão de conta nas Configurações e melhorias de estabilidade",
+    "de": "• Offizielle Umrechnungstabellen für Gamma, PNK, Anchor und Madeira im Konverter\n• Aktualisierte DMC-Farbpalette und automatische Code-Aktualisierung für unbegonnene Muster\n• Datenschutzeinstellungen, Kontolöschung in den Einstellungen und Stabilitätsverbesserungen",
+    "fr": "• Tables officielles de conversion des fils Gamma, PNK, Anchor et Madeira dans le convertisseur\n• Palette DMC mise à jour et actualisation automatique des codes pour les grilles non commencées\n• Paramètres de confidentialité, suppression de compte et améliorations de stabilité",
+    "it": "• Tabelle ufficiali di conversione filati Gamma, PNK, Anchor e Madeira nel convertitore\n• Palette DMC aggiornata e aggiornamento automatico dei codici per gli schemi non iniziati\n• Impostazioni sulla privacy, eliminazione account e miglioramenti di stabilità"
   }
 }
