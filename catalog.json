@@ -1,5 +1,21 @@
 [
   {
+    "id": "shop_pink_goat_soft",
+    "title": "Pink Goat Soft",
+    "designer": "Renenet",
+    "category": "animals",
+    "image": "/images/shop_pink_goat_soft.png",
+    "description": "",
+    "tags": [],
+    "remove_background": true,
+    "scheme_url": "/schemes/shop_pink_goat_soft.json",
+    "grid_width": 80,
+    "grid_height": 80,
+    "colors_count": 8,
+    "total_stitches": 3353,
+    "created_at": "2027-01-02T02:29:37.448Z"
+  },
+  {
     "id": "shop_christmas_decorations",
     "title": "Christmas decorations",
     "designer": "Cross Stitch Companion",
